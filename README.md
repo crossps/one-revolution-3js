@@ -1,6 +1,6 @@
 # One Revolution
 
-[Download the film](https://github.com/crossps/one-revolution-3js/releases/download/v1.0.0/one-revolution.mp4) ? 60 seconds ? 1920 ? 1080 ? 60 fps
+Three.js source ? 60 seconds ? 1920 ? 1080 ? 60 fps
 
 A sundial drifts through space. The camera drops into a forest on its rim and flies through eight ages in one continuous shot. A mammoth hunt gives way to the first fire, then fields, factories and a neon city. The last inhabitants turn to watch the camera pass before they leave. Trees take root in the ruins, and the flight returns to its first frame.
 
